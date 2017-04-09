@@ -1,0 +1,1 @@
+Willkommen zur ausführlichen Dokumentation und Modellierung von dieser Snake-Implementation.
